@@ -8,10 +8,12 @@ Rigged 3D characters from [kinari.church](https://kinari.church), built after cr
 |---|---|---|---|---|---|---|
 | ![Turoń](characters/turon/preview.jpg) | [**Turoń**](characters/turon/) (TOO-ron), a.k.a. Clapjaw | 1.2.2 | 1.96 m | 186 | 10 | about 335,000 |
 | ![Licho](characters/licho/preview.jpg) | [**Licho**](characters/licho/) (LEE-khaw), a.k.a. Hitch | 1.0.0 | 1.1 m | 95 | 3 | about 176,000 |
+| ![Południca](characters/poludnica/preview.jpg) | [**Południca**](characters/poludnica/) (poh-wood-NEE-tsa), a.k.a. Lady Noon | 1.0.2 | 2.54 m | 97 | 4 | about 241,000 |
+| ![Utopiec](characters/utopiec/preview.jpg) | [**Utopiec**](characters/utopiec/) (oo-TOP-yets), a.k.a. Bilge | 1.0.2 | about 1.2 m, on all fours | 209 | 5 | about 576,000 |
 
 ## Files
 
-Download the models from the releases: [Turoń 1.2.2](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/turon-v1.2.2) and [Licho 1.0.0](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/licho-v1.0.0). Each release holds:
+Download the models from the releases: [Turoń 1.2.2](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/turon-v1.2.2), [Licho 1.0.0](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/licho-v1.0.0), [Południca 1.0.2](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/poludnica-v1.0.2) and [Utopiec 1.0.2](https://github.com/hretheum/kinari-unquiet-folk/releases/tag/utopiec-v1.0.2). Each release holds:
 
 - `<name>-<version>.blend`: the source model with the full control rig, procedural materials and all clips. Made in Blender 5.3.
 - `<name>-<version>.glb`: the same model with baked textures, skeleton and clips, for game engines and three.js.
@@ -23,9 +25,9 @@ Units are metres, 30 frames per second. In Blender the characters face -Y.
 
 ## Credit
 
-> “Turoń” and “Licho” from Unquiet Folk by Kinari (https://kinari.church), CC BY 4.0. Changes: …
+> “Turoń”, “Licho”, “Południca” and “Utopiec” from Unquiet Folk by Kinari (https://kinari.church), CC BY 4.0. Changes: …
 
-Name the character you used, keep the link to the licence (https://creativecommons.org/licenses/by/4.0/), and say what you changed.
+Name only the characters you used, keep the link to the licence (https://creativecommons.org/licenses/by/4.0/), and say what you changed.
 
 ## What the licence does not cover
 
